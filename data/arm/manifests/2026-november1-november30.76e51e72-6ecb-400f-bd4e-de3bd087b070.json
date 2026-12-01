@@ -1,0 +1,123 @@
+{
+  "component": "2026-november1-november30",
+  "componentGlobalKey": "76e51e72-6ecb-400f-bd4e-de3bd087b070",
+  "componentObject": "AccountingPeriod",
+  "edges": [
+    {
+      "direction": "forward",
+      "field": "Product2Id",
+      "from": "PricebookEntry:fd37f0dc-546a-41a0-addc-ac247512f720",
+      "required": true,
+      "to": "Product2:bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+    },
+    {
+      "direction": "reverse",
+      "field": "Product2Id",
+      "from": "PricebookEntry:fd37f0dc-546a-41a0-addc-ac247512f720",
+      "required": true,
+      "to": "Product2:bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+    },
+    {
+      "direction": "forward",
+      "field": "ProductId",
+      "from": "ProductCategoryProduct:cc348e39-cf90-4564-929d-46f47545c4a4",
+      "required": true,
+      "to": "Product2:bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+    },
+    {
+      "direction": "reverse",
+      "field": "ProductId",
+      "from": "ProductCategoryProduct:cc348e39-cf90-4564-929d-46f47545c4a4",
+      "required": false,
+      "to": "Product2:bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+    },
+    {
+      "direction": "forward",
+      "field": "CatalogId",
+      "from": "ProductCategoryProduct:cc348e39-cf90-4564-929d-46f47545c4a4",
+      "required": true,
+      "to": "ProductCatalog:10193da2-6521-46c5-a36f-ac5beda66b1b"
+    },
+    {
+      "direction": "forward",
+      "field": "ProductCategoryId",
+      "from": "ProductCategoryProduct:cc348e39-cf90-4564-929d-46f47545c4a4",
+      "required": true,
+      "to": "ProductCategory:0ee1f062-fb20-4e4a-a49f-df8d59caa8c8"
+    }
+  ],
+  "leaves": [
+    {
+      "fromGlobalKey": "fd37f0dc-546a-41a0-addc-ac247512f720",
+      "fromObject": "PricebookEntry",
+      "reason": "byName",
+      "ref": "One Time",
+      "targetObject": "ProductSellingModel"
+    },
+    {
+      "fromGlobalKey": "fd37f0dc-546a-41a0-addc-ac247512f720",
+      "fromObject": "PricebookEntry",
+      "reason": "byName",
+      "ref": "Standard Price Book",
+      "targetObject": "Pricebook2"
+    },
+    {
+      "fromGlobalKey": "bc8b518c-48a6-4d57-ab7f-8f090e3254ec",
+      "fromObject": "Product2",
+      "reason": "recordType",
+      "ref": "Commercial"
+    }
+  ],
+  "nodes": [
+    {
+      "globalKey": "76e51e72-6ecb-400f-bd4e-de3bd087b070",
+      "label": "2026-November1-November30",
+      "object": "AccountingPeriod"
+    },
+    {
+      "globalKey": "fd37f0dc-546a-41a0-addc-ac247512f720",
+      "label": "APPQA Standalone",
+      "object": "PricebookEntry"
+    },
+    {
+      "globalKey": "bc8b518c-48a6-4d57-ab7f-8f090e3254ec",
+      "label": "APPQA Standalone",
+      "object": "Product2"
+    },
+    {
+      "globalKey": "10193da2-6521-46c5-a36f-ac5beda66b1b",
+      "label": "APPQA Catalog",
+      "object": "ProductCatalog"
+    },
+    {
+      "globalKey": "0ee1f062-fb20-4e4a-a49f-df8d59caa8c8",
+      "label": "APPQA Category",
+      "object": "ProductCategory"
+    },
+    {
+      "displayLabel": "APPQA Category ↔ APPQA Standalone ↔ APPQA Catalog",
+      "globalKey": "cc348e39-cf90-4564-929d-46f47545c4a4",
+      "label": "00000048",
+      "object": "ProductCategoryProduct"
+    }
+  ],
+  "replaceScopeWindows": [
+    {
+      "complete": [
+        "bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+      ],
+      "object": "ProductCategoryProduct",
+      "viaField": "ProductId"
+    }
+  ],
+  "roots": [
+    {
+      "globalKey": "76e51e72-6ecb-400f-bd4e-de3bd087b070",
+      "object": "AccountingPeriod"
+    },
+    {
+      "globalKey": "bc8b518c-48a6-4d57-ab7f-8f090e3254ec",
+      "object": "Product2"
+    }
+  ]
+}
