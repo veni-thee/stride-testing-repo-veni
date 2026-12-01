@@ -1,0 +1,30 @@
+{
+  "slug": "qa-app-apex",
+  "name": "qa-app-apex",
+  "createdAt": "2026-12-01T10:49:35.849Z",
+  "updatedAt": "2026-12-01T10:49:35.849Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "ApexClass",
+          "fullName": "AppQA_DiscountService"
+        },
+        {
+          "type": "ApexClass",
+          "fullName": "AppQA_DiscountServiceTest"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-apex",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-apex.json",
+    "force-app/main/default/classes/AppQA_DiscountService.cls",
+    "force-app/main/default/classes/AppQA_DiscountService.cls-meta.xml",
+    "force-app/main/default/classes/AppQA_DiscountServiceTest.cls",
+    "force-app/main/default/classes/AppQA_DiscountServiceTest.cls-meta.xml"
+  ]
+}
