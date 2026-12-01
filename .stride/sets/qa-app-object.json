@@ -1,0 +1,48 @@
+{
+  "slug": "qa-app-object",
+  "name": "qa-app-object",
+  "createdAt": "2026-12-01T08:11:32.818Z",
+  "updatedAt": "2026-12-01T08:11:32.818Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "CustomObject",
+          "fullName": "AppQA_Discount__c"
+        },
+        {
+          "type": "CustomField",
+          "fullName": "AppQA_Discount__c.Region__c"
+        },
+        {
+          "type": "CustomField",
+          "fullName": "AppQA_Discount__c.Tier__c"
+        },
+        {
+          "type": "CustomField",
+          "fullName": "AppQA_Discount__c.Discount_Percent__c"
+        },
+        {
+          "type": "ValidationRule",
+          "fullName": "AppQA_Discount__c.Discount_Max_50"
+        },
+        {
+          "type": "Flow",
+          "fullName": "AppQA_Discount_Default_Region"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-object",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-object.json",
+    "force-app/main/default/flows/AppQA_Discount_Default_Region.flow-meta.xml",
+    "force-app/main/default/objects/AppQA_Discount__c/AppQA_Discount__c.object-meta.xml",
+    "force-app/main/default/objects/AppQA_Discount__c/fields/Discount_Percent__c.field-meta.xml",
+    "force-app/main/default/objects/AppQA_Discount__c/fields/Region__c.field-meta.xml",
+    "force-app/main/default/objects/AppQA_Discount__c/fields/Tier__c.field-meta.xml",
+    "force-app/main/default/objects/AppQA_Discount__c/validationRules/Discount_Max_50.validationRule-meta.xml"
+  ]
+}
