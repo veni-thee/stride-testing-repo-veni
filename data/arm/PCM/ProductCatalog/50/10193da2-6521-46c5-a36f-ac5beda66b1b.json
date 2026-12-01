@@ -1,0 +1,13 @@
+{
+  "globalKey": "10193da2-6521-46c5-a36f-ac5beda66b1b",
+  "object": "ProductCatalog",
+  "record": {
+    "CatalogType": "Sales",
+    "Code": null,
+    "Description": null,
+    "EffectiveEndDate": null,
+    "EffectiveStartDate": null,
+    "GlobalKey__c": "10193da2-6521-46c5-a36f-ac5beda66b1b",
+    "Name": "APPQA Catalog"
+  }
+}

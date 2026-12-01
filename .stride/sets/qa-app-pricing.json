@@ -1,0 +1,62 @@
+{
+  "slug": "qa-app-pricing",
+  "name": "qa-app-pricing",
+  "createdAt": "2026-12-01T14:01:12.337Z",
+  "updatedAt": "2026-12-01T14:01:12.337Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "ExpressionSetDefinition",
+          "fullName": "Pricing_Procedure_Test_3"
+        },
+        {
+          "type": "ExpressionSetDefinitionVersion",
+          "fullName": "Pricing_Procedure_Test_3_V1"
+        }
+      ]
+    },
+    "arm": {
+      "selections": [
+        {
+          "object": "AccountingPeriod",
+          "intent": "picked",
+          "records": [
+            "76e51e72-6ecb-400f-bd4e-de3bd087b070"
+          ]
+        },
+        {
+          "object": "Product2",
+          "intent": "picked",
+          "records": [
+            "bc8b518c-48a6-4d57-ab7f-8f090e3254ec"
+          ]
+        }
+      ],
+      "includedDeps": [],
+      "deployScope": "complete",
+      "configData": {
+        "objects": [
+          "AccountingPeriod",
+          "Product2"
+        ]
+      }
+    }
+  },
+  "branch": "feature/qa-app-pricing",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-pricing.json",
+    "data/arm/Billing/AccountingPeriod/c0/76e51e72-6ecb-400f-bd4e-de3bd087b070.json",
+    "data/arm/PCM/Product2/ac/bc8b518c-48a6-4d57-ab7f-8f090e3254ec.json",
+    "data/arm/PCM/ProductCatalog/50/10193da2-6521-46c5-a36f-ac5beda66b1b.json",
+    "data/arm/PCM/ProductCategory/88/0ee1f062-fb20-4e4a-a49f-df8d59caa8c8.json",
+    "data/arm/PCM/ProductCategoryProduct/4d/cc348e39-cf90-4564-929d-46f47545c4a4.json",
+    "data/arm/Pricing/PricebookEntry/b0/fd37f0dc-546a-41a0-addc-ac247512f720.json",
+    "data/arm/Pricing/ProductSellingModelOption/28/APPQA_STANDALONE_One_Time.28f8d4c7.json",
+    "data/arm/manifests/2026-november1-november30.76e51e72-6ecb-400f-bd4e-de3bd087b070.json",
+    "force-app/main/default/expressionSetDefinition/Pricing_Procedure_Test_3.expressionSetDefinition-meta.xml",
+    "force-app/main/default/expressionSetVersion/Pricing_Procedure_Test_3_V1.expressionSetVersion-meta.xml"
+  ]
+}

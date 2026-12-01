@@ -1,0 +1,14 @@
+{
+  "globalKey": "0ee1f062-fb20-4e4a-a49f-df8d59caa8c8",
+  "object": "ProductCategory",
+  "record": {
+    "Catalog.GlobalKey__c": "10193da2-6521-46c5-a36f-ac5beda66b1b",
+    "Code": null,
+    "Description": null,
+    "GlobalKey__c": "0ee1f062-fb20-4e4a-a49f-df8d59caa8c8",
+    "IsNavigational": true,
+    "Name": "APPQA Category",
+    "ParentCategory": null,
+    "SortOrder": null
+  }
+}
