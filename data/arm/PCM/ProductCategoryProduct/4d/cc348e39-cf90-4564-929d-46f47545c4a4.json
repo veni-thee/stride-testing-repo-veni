@@ -1,0 +1,9 @@
+{
+  "globalKey": "cc348e39-cf90-4564-929d-46f47545c4a4",
+  "object": "ProductCategoryProduct",
+  "record": {
+    "GlobalKey__c": "cc348e39-cf90-4564-929d-46f47545c4a4",
+    "Product.GlobalKey__c": "bc8b518c-48a6-4d57-ab7f-8f090e3254ec",
+    "ProductCategory.GlobalKey__c": "0ee1f062-fb20-4e4a-a49f-df8d59caa8c8"
+  }
+}
