@@ -1,0 +1,28 @@
+{
+  "slug": "qa-app-dt",
+  "name": "qa-app-dt",
+  "createdAt": "2026-12-01T11:19:46.142Z",
+  "updatedAt": "2026-12-01T11:19:46.142Z",
+  "version": 1,
+  "lanes": {
+    "decisionTables": {
+      "tables": [
+        {
+          "developerName": "AppQA_Discount_DT",
+          "sourceObject": "AppQA_Discount__c"
+        },
+        {
+          "developerName": "AppQA_Product_DT",
+          "sourceObject": "Product2"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-dt",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-dt.json",
+    "data/arm/decisionTables/AppQA_Discount_DT.decisionTable.json",
+    "data/arm/decisionTables/AppQA_Product_DT.decisionTable.json"
+  ]
+}
