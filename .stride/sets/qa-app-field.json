@@ -1,0 +1,23 @@
+{
+  "slug": "qa-app-field",
+  "name": "qa-app-field",
+  "createdAt": "2026-12-01T07:31:53.462Z",
+  "updatedAt": "2026-12-01T07:31:53.462Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "CustomField",
+          "fullName": "Account.AppQA_Tier__c"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-field",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-field.json",
+    "force-app/main/default/objects/Account/fields/AppQA_Tier__c.field-meta.xml"
+  ]
+}
