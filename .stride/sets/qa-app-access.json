@@ -2,8 +2,8 @@
   "slug": "qa-app-access",
   "name": "qa-app-access",
   "createdAt": "2026-12-01T07:55:27.132Z",
-  "updatedAt": "2026-12-01T07:55:27.132Z",
-  "version": 1,
+  "updatedAt": "2026-12-01T11:00:37.100Z",
+  "version": 2,
   "lanes": {
     "metadata": {
       "components": [
@@ -14,15 +14,14 @@
         {
           "type": "PermissionSetGroup",
           "fullName": "AppQA_PSG"
+        },
+        {
+          "type": "ApexClass",
+          "fullName": "AppQA_Util"
         }
       ]
     }
   },
   "branch": "feature/qa-app-access",
-  "baseBranch": "main",
-  "writtenPaths": [
-    ".stride/sets/qa-app-access.json",
-    "force-app/main/default/permissionsetgroups/AppQA_PSG.permissionsetgroup-meta.xml",
-    "force-app/main/default/permissionsets/AppQA_Access.permissionset-meta.xml"
-  ]
+  "baseBranch": "main"
 }
