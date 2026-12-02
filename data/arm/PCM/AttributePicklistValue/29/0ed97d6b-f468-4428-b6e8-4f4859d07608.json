@@ -1,0 +1,16 @@
+{
+  "globalKey": "0ed97d6b-f468-4428-b6e8-4f4859d07608",
+  "object": "AttributePicklistValue",
+  "record": {
+    "Abbreviation": null,
+    "Code": "APPQA_SPD_1Gbps",
+    "DisplayValue": "1 Gbps",
+    "GlobalKey__c": "0ed97d6b-f468-4428-b6e8-4f4859d07608",
+    "IsDefault": false,
+    "Name": "1 Gbps",
+    "Picklist.GlobalKey__c": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+    "Sequence": 3,
+    "Status": "Active",
+    "Value": "1 Gbps"
+  }
+}

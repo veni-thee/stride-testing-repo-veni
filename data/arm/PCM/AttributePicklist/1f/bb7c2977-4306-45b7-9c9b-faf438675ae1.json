@@ -1,0 +1,13 @@
+{
+  "globalKey": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+  "object": "AttributePicklist",
+  "record": {
+    "Code": "APPQA_SPEED",
+    "DataType": "Text",
+    "Description": null,
+    "GlobalKey__c": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+    "Name": "APPQA Speed",
+    "Status": "Active",
+    "UnitOfMeasure": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "globalKey": "20600ae9-9317-4b6d-a003-7e12ed835932",
+  "object": "AttributePicklistValue",
+  "record": {
+    "Abbreviation": null,
+    "Code": "APPQA_SPD_100Mbps",
+    "DisplayValue": "100 Mbps",
+    "GlobalKey__c": "20600ae9-9317-4b6d-a003-7e12ed835932",
+    "IsDefault": false,
+    "Name": "100 Mbps",
+    "Picklist.GlobalKey__c": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+    "Sequence": 1,
+    "Status": "Active",
+    "Value": "100 Mbps"
+  }
+}

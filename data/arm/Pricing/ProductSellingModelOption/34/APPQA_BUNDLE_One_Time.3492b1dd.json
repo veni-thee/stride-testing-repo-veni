@@ -1,0 +1,10 @@
+{
+  "globalKey": "APPQA_BUNDLE|One Time",
+  "object": "ProductSellingModelOption",
+  "record": {
+    "IsDefault": false,
+    "Product2.GlobalKey__c": "2f4c4284-55ee-40a0-8120-c3734995df11",
+    "ProductSellingModel.Name": "One Time",
+    "ProrationPolicy": null
+  }
+}
