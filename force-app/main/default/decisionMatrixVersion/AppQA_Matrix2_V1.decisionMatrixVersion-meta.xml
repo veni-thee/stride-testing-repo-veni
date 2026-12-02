@@ -14,10 +14,10 @@
         <isWildcardColumn>false</isWildcardColumn>
         <name>Discount</name>
     </columns>
-    <decisionMatrixDefinition>AppQA_Matrix</decisionMatrixDefinition>
-    <label>AppQA Matrix V1</label>
+    <decisionMatrixDefinition>AppQA_Matrix2</decisionMatrixDefinition>
+    <label>AppQA Matrix2 V1</label>
     <rank>1</rank>
-    <startDate>2026-11-25T00:00:00.000Z</startDate>
+    <startDate>2026-12-02T00:00:00.000Z</startDate>
     <status>Active</status>
     <versionNumber>1</versionNumber>
 </DecisionMatrixDefinitionVersion>
