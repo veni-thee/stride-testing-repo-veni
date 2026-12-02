@@ -1,0 +1,25 @@
+{
+  "slug": "qa-app-cml",
+  "name": "qa-app-cml",
+  "createdAt": "2026-12-02T06:58:25.785Z",
+  "updatedAt": "2026-12-02T06:58:25.785Z",
+  "version": 1,
+  "lanes": {
+    "cml": {
+      "versions": [
+        {
+          "esdDeveloperName": "AppQA_OrderRules",
+          "developerName": "AppQA_OrderRules_V1",
+          "version": 1
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-cml",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-cml.json",
+    "data/arm/cml/AppQA_OrderRules/AppQA_OrderRules_V1.cml",
+    "data/arm/cml/AppQA_OrderRules/AppQA_OrderRules_V1.json"
+  ]
+}
