@@ -2,8 +2,8 @@
   "slug": "qa-app-access",
   "name": "qa-app-access",
   "createdAt": "2026-12-01T07:55:27.132Z",
-  "updatedAt": "2026-12-01T11:02:14.083Z",
-  "version": 3,
+  "updatedAt": "2026-12-02T10:51:57.273Z",
+  "version": 4,
   "lanes": {
     "metadata": {
       "components": [
@@ -27,5 +27,6 @@
     }
   },
   "branch": "feature/qa-app-access",
-  "baseBranch": "main"
+  "baseBranch": "main",
+  "author": "local@stride"
 }

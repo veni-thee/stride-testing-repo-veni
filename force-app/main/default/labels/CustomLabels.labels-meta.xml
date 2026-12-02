@@ -6,6 +6,6 @@
         <language>en_US</language>
         <protected>false</protected>
         <shortDescription>AppQA Welcome</shortDescription>
-        <value>Welcome, {0}!</value>
+        <value>Welcome (fixed in SIT).</value>
     </labels>
 </CustomLabels>
