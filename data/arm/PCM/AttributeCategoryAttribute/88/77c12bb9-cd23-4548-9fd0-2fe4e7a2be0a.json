@@ -1,0 +1,9 @@
+{
+  "globalKey": "77c12bb9-cd23-4548-9fd0-2fe4e7a2be0a",
+  "object": "AttributeCategoryAttribute",
+  "record": {
+    "AttributeCategory.GlobalKey__c": "2666d690-13e1-4694-a55f-a3ae36e99c5b",
+    "AttributeDefinition.GlobalKey__c": "71ac33ca-68c4-41b2-9313-a93210354754",
+    "GlobalKey__c": "77c12bb9-cd23-4548-9fd0-2fe4e7a2be0a"
+  }
+}

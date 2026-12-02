@@ -1,0 +1,10 @@
+{
+  "globalKey": "APPQA_INSTALL|One Time",
+  "object": "ProductSellingModelOption",
+  "record": {
+    "IsDefault": false,
+    "Product2.GlobalKey__c": "d843562f-5388-4e0a-9377-511fa0286b1b",
+    "ProductSellingModel.Name": "One Time",
+    "ProrationPolicy": null
+  }
+}

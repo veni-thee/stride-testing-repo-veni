@@ -1,0 +1,10 @@
+{
+  "globalKey": "2666d690-13e1-4694-a55f-a3ae36e99c5b",
+  "object": "AttributeCategory",
+  "record": {
+    "Code": "APPQA_NET",
+    "Description": null,
+    "GlobalKey__c": "2666d690-13e1-4694-a55f-a3ae36e99c5b",
+    "Name": "APPQA Network"
+  }
+}
