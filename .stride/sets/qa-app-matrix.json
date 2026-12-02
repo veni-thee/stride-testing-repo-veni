@@ -1,0 +1,70 @@
+{
+  "slug": "qa-app-matrix",
+  "name": "qa-app-matrix",
+  "createdAt": "2026-12-02T08:17:25.230Z",
+  "updatedAt": "2026-12-02T08:17:25.230Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "DecisionMatrixDefinition",
+          "fullName": "AppQA_Matrix"
+        },
+        {
+          "type": "DecisionMatrixDefinitionVersion",
+          "fullName": "AppQA_Matrix_V1"
+        }
+      ]
+    },
+    "arm": {
+      "selections": [
+        {
+          "object": "Product2",
+          "intent": "picked",
+          "records": [
+            "2f4c4284-55ee-40a0-8120-c3734995df11"
+          ]
+        }
+      ],
+      "includedDeps": [],
+      "deployScope": "complete",
+      "configData": {
+        "objects": [
+          "Product2"
+        ]
+      }
+    }
+  },
+  "branch": "feature/qa-app-matrix",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-matrix.json",
+    "data/arm/PCM/AttributeCategory/d5/2666d690-13e1-4694-a55f-a3ae36e99c5b.json",
+    "data/arm/PCM/AttributeCategoryAttribute/88/77c12bb9-cd23-4548-9fd0-2fe4e7a2be0a.json",
+    "data/arm/PCM/AttributeDefinition/18/71ac33ca-68c4-41b2-9313-a93210354754.json",
+    "data/arm/PCM/AttributePicklist/1f/bb7c2977-4306-45b7-9c9b-faf438675ae1.json",
+    "data/arm/PCM/AttributePicklistValue/29/0ed97d6b-f468-4428-b6e8-4f4859d07608.json",
+    "data/arm/PCM/AttributePicklistValue/75/f50226c7-e3e6-41fe-b0ea-0a80704cb0e5.json",
+    "data/arm/PCM/AttributePicklistValue/a2/20600ae9-9317-4b6d-a003-7e12ed835932.json",
+    "data/arm/PCM/Product2/60/d843562f-5388-4e0a-9377-511fa0286b1b.json",
+    "data/arm/PCM/Product2/c8/19c64470-1afb-4f79-9da9-f783a9af68f5.json",
+    "data/arm/PCM/Product2/e6/2f4c4284-55ee-40a0-8120-c3734995df11.json",
+    "data/arm/PCM/ProductCatalog/50/10193da2-6521-46c5-a36f-ac5beda66b1b.json",
+    "data/arm/PCM/ProductCategory/88/0ee1f062-fb20-4e4a-a49f-df8d59caa8c8.json",
+    "data/arm/PCM/ProductCategoryProduct/7d/7595e5e0-1267-4455-9566-a6168a2c01a2.json",
+    "data/arm/PCM/ProductClassification/6e/7212da91-5d95-422e-a162-1a6b69dff8e3.json",
+    "data/arm/PCM/ProductClassificationAttr/8e/eb36d63a-866a-4517-a4e6-35fd323ce433.json",
+    "data/arm/PCM/ProductRelatedComponent/2d/e976ec4c-f494-4266-b87a-0b422edde352.json",
+    "data/arm/PCM/ProductRelatedComponent/e3/b2d47905-8201-463c-b429-006c4e973b8b.json",
+    "data/arm/Pricing/PricebookEntry/78/8eace737-2b2b-4df6-b258-1e612ee2ea03.json",
+    "data/arm/Pricing/PricebookEntry/81/831c5401-f56e-4821-ae8b-616264769c3c.json",
+    "data/arm/Pricing/PricebookEntry/fe/eeff8d48-43c8-474f-8a4d-cc21f436e2ac.json",
+    "data/arm/Pricing/ProductSellingModelOption/33/APPQA_ROUTER_One_Time.333818bf.json",
+    "data/arm/Pricing/ProductSellingModelOption/34/APPQA_BUNDLE_One_Time.3492b1dd.json",
+    "data/arm/Pricing/ProductSellingModelOption/5c/APPQA_INSTALL_One_Time.5ce66c38.json",
+    "data/arm/manifests/appqa-bundle.2f4c4284-55ee-40a0-8120-c3734995df11.json",
+    "force-app/main/default/decisionMatrixDefinition/AppQA_Matrix.decisionMatrixDefinition-meta.xml",
+    "force-app/main/default/decisionMatrixVersion/AppQA_Matrix_V1.decisionMatrixVersion-meta.xml"
+  ]
+}

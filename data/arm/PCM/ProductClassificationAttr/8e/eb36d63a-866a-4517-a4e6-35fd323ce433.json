@@ -1,0 +1,29 @@
+{
+  "globalKey": "eb36d63a-866a-4517-a4e6-35fd323ce433",
+  "object": "ProductClassificationAttr",
+  "record": {
+    "AttributeCategory.GlobalKey__c": "2666d690-13e1-4694-a55f-a3ae36e99c5b",
+    "AttributeDefinition.GlobalKey__c": "71ac33ca-68c4-41b2-9313-a93210354754",
+    "AttributeNameOverride": "APPQA Speed",
+    "DefaultValue": null,
+    "Description": null,
+    "DisplayType": null,
+    "GlobalKey__c": "eb36d63a-866a-4517-a4e6-35fd323ce433",
+    "HelpText": null,
+    "IsHidden": false,
+    "IsPriceImpacting": false,
+    "IsReadOnly": false,
+    "IsRequired": false,
+    "MaximumCharacterCount": null,
+    "MaximumValue": null,
+    "MinimumCharacterCount": null,
+    "MinimumValue": null,
+    "Name": "APPQA Speed",
+    "OverriddenInheritedAttribute": null,
+    "ProductClassification.GlobalKey__c": "7212da91-5d95-422e-a162-1a6b69dff8e3",
+    "Sequence": null,
+    "Status": "Active",
+    "StepValue": null,
+    "ValueDescription": null
+  }
+}

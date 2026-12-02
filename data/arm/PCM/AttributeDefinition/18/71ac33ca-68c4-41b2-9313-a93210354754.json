@@ -1,0 +1,21 @@
+{
+  "globalKey": "71ac33ca-68c4-41b2-9313-a93210354754",
+  "object": "AttributeDefinition",
+  "record": {
+    "Code": null,
+    "DataType": "Picklist",
+    "DefaultHelpText": null,
+    "DefaultValue": null,
+    "Description": null,
+    "DeveloperName": "APPQA_Speed",
+    "GlobalKey__c": "71ac33ca-68c4-41b2-9313-a93210354754",
+    "IsActive": true,
+    "IsRequired": false,
+    "Label": "APPQA Speed",
+    "Name": "APPQA Speed",
+    "Picklist.GlobalKey__c": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+    "SourceSystemIdentifier": null,
+    "UnitOfMeasure": null,
+    "ValueDescription": null
+  }
+}

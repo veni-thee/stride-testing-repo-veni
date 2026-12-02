@@ -1,0 +1,24 @@
+{
+  "globalKey": "e976ec4c-f494-4266-b87a-0b422edde352",
+  "object": "ProductRelatedComponent",
+  "record": {
+    "ChildProduct.GlobalKey__c": "19c64470-1afb-4f79-9da9-f783a9af68f5",
+    "ChildProductClassification": null,
+    "ChildSellingModel": null,
+    "DoesBundlePriceIncludeChild": true,
+    "GlobalKey__c": "e976ec4c-f494-4266-b87a-0b422edde352",
+    "IsComponentRequired": true,
+    "IsDefaultComponent": true,
+    "IsQuantityEditable": false,
+    "MaxQuantity": null,
+    "MinQuantity": null,
+    "ParentProduct.GlobalKey__c": "2f4c4284-55ee-40a0-8120-c3734995df11",
+    "ParentSellingModel": null,
+    "ProductComponentGroup": null,
+    "ProductRelationshipType.Name": "Bundle to Bundle Component Relationship",
+    "Quantity": 1,
+    "QuantityScaleMethod": "Proportional",
+    "QuoteVisibility": "Always",
+    "Sequence": 1
+  }
+}

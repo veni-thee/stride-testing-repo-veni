@@ -1,0 +1,16 @@
+{
+  "globalKey": "f50226c7-e3e6-41fe-b0ea-0a80704cb0e5",
+  "object": "AttributePicklistValue",
+  "record": {
+    "Abbreviation": null,
+    "Code": "APPQA_SPD_500Mbps",
+    "DisplayValue": "500 Mbps",
+    "GlobalKey__c": "f50226c7-e3e6-41fe-b0ea-0a80704cb0e5",
+    "IsDefault": false,
+    "Name": "500 Mbps",
+    "Picklist.GlobalKey__c": "bb7c2977-4306-45b7-9c9b-faf438675ae1",
+    "Sequence": 2,
+    "Status": "Active",
+    "Value": "500 Mbps"
+  }
+}

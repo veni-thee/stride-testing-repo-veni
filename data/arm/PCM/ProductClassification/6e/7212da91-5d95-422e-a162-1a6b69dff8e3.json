@@ -1,0 +1,11 @@
+{
+  "globalKey": "7212da91-5d95-422e-a162-1a6b69dff8e3",
+  "object": "ProductClassification",
+  "record": {
+    "Code": "APPQA_CLS",
+    "GlobalKey__c": "7212da91-5d95-422e-a162-1a6b69dff8e3",
+    "Name": "APPQA Classification",
+    "ParentProductClassification": null,
+    "Status": "Active"
+  }
+}
