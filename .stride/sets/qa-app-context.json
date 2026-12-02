@@ -1,0 +1,23 @@
+{
+  "slug": "qa-app-context",
+  "name": "qa-app-context",
+  "createdAt": "2026-12-02T09:41:55.462Z",
+  "updatedAt": "2026-12-02T09:41:55.462Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "ContextDefinition",
+          "fullName": "SalesTransactionContextExt_256"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-context",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-context.json",
+    "force-app/main/default/contextDefinitions/SalesTransactionContextExt_256.contextDefinition-meta.xml"
+  ]
+}
