@@ -1,0 +1,14 @@
+{
+  "globalKey": "8eace737-2b2b-4df6-b258-1e612ee2ea03",
+  "object": "PricebookEntry",
+  "record": {
+    "GlobalKey__c": "8eace737-2b2b-4df6-b258-1e612ee2ea03",
+    "IsActive": true,
+    "IsDerived": false,
+    "Pricebook2.Name": "Standard Price Book",
+    "Product2.GlobalKey__c": "d843562f-5388-4e0a-9377-511fa0286b1b",
+    "ProductSellingModel.Name": "One Time",
+    "UnitPrice": 50,
+    "UseStandardPrice": false
+  }
+}

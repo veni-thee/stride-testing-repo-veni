@@ -1,0 +1,9 @@
+{
+  "globalKey": "7595e5e0-1267-4455-9566-a6168a2c01a2",
+  "object": "ProductCategoryProduct",
+  "record": {
+    "GlobalKey__c": "7595e5e0-1267-4455-9566-a6168a2c01a2",
+    "Product.GlobalKey__c": "2f4c4284-55ee-40a0-8120-c3734995df11",
+    "ProductCategory.GlobalKey__c": "0ee1f062-fb20-4e4a-a49f-df8d59caa8c8"
+  }
+}
