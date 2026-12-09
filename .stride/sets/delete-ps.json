@@ -1,0 +1,24 @@
+{
+  "slug": "delete-ps",
+  "name": "delete-ps",
+  "createdAt": "2026-12-09T11:14:07.593Z",
+  "updatedAt": "2026-12-09T11:14:07.593Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "PermissionSet",
+          "fullName": "AppQA_DeleteMe",
+          "changeKind": "delete"
+        }
+      ]
+    }
+  },
+  "branch": "feature/delete-ps",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/delete-ps.json",
+    "force-app/main/default/permissionsets/AppQA_DeleteMe.permissionset-meta.xml"
+  ]
+}
