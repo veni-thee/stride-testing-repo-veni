@@ -1,0 +1,4 @@
+InputData,OutputData
+"{""Tier"":""Platinum""}","{""Discount"":""20""}"
+"{""Tier"":""Gold""}","{""Discount"":""12""}"
+"{""Tier"":""Silver""}","{""Discount"":""6""}"
