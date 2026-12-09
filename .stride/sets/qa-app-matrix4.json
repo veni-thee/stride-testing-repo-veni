@@ -1,0 +1,28 @@
+{
+  "slug": "qa-app-matrix4",
+  "name": "qa-app-matrix4",
+  "createdAt": "2026-12-09T11:27:37.492Z",
+  "updatedAt": "2026-12-09T11:27:37.492Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "DecisionMatrixDefinition",
+          "fullName": "AppQA_Matrix2"
+        },
+        {
+          "type": "DecisionMatrixDefinitionVersion",
+          "fullName": "AppQA_Matrix2_V1"
+        }
+      ]
+    }
+  },
+  "branch": "feature/qa-app-matrix4",
+  "baseBranch": "main",
+  "writtenPaths": [
+    ".stride/sets/qa-app-matrix4.json",
+    "force-app/main/default/decisionMatrixDefinition/AppQA_Matrix2.decisionMatrixDefinition-meta.xml",
+    "force-app/main/default/decisionMatrixVersion/AppQA_Matrix2_V1.decisionMatrixVersion-meta.xml"
+  ]
+}
